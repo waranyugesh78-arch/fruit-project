@@ -1,0 +1,44 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+nav{
+    background-color: black;
+    color: white;
+}
+li{
+    display: inline;
+}
+.header{
+    text-align: center;
+    
+}
+li:hover{
+    color: grey;
+    cursor: pointer;
+}
+.one{
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+    display: inline-block;
+    width:  275px;
+    margin: 20px;
+
+
+}
+.product{
+    text-align: center;
+    margin: 15px;
+    padding: 15px;
+}
+p:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.two{
+    background-color: black;
+    color: white;
+}
